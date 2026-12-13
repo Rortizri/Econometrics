@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-13T09:50:20.613292Z",
+  "_captured_run_id": "r_634ab01e6332415f8e71f733566b495e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE REG used (Total process time):",
+    "NOTE: PROCEDURE AUTOREG used (Total process time):",
+    "NOTE: The data set WORK.RESID1 has 60 observations and 9 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

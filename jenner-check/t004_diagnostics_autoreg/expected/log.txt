@@ -1,0 +1,82 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock monthly panel standing in for data.xlsx (Bolivia and Argentina, 30 months each) */
+5          data DATAP;
+6            length Pays $ 9;
+7            input Pays $ Date Inflation Inflation1 Emission Reserve_Legale Balance_Commerciale Taux_Change;
+8            datalines;
+69         ;
+70         run;
+
+NOTE: The data set WORK.DATAP has 60 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         data DATAB; set DATAP; if Pays='Bolivia'; run;
+
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAB has 30 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+73         data DATAA; set DATAP; if Pays='Argentina'; run;
+
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAA has 30 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+74
+75         /*TEST D'HETEROSCEDASTICITE*/
+76
+77         proc reg data= DATAP;
+78         model Inflation= Emission	Inflation1 Reserve_Legale Balance_Commerciale	Taux_Change/SPEC;
+79         run;
+80
+81         /*TEST DE NORMALITE DES RESIDUS*/
+82
+83         proc reg data=DATAP;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+84         model Inflation= Emission	Inflation1 Reserve_Legale Balance_Commerciale	Taux_Change;
+85         output out=resid1 residual=uhat;
+86         run;
+87
+88         PROC AUTOREG data=DATAP;
+NOTE: The data set WORK.RESID1 has 60 observations and 9 variables.
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89         model Inflation= Emission	Inflation1 Reserve_Legale Balance_Commerciale	Taux_Change/ NORMAL;
+90         RUN;
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+91
+92         /*PROCESSUS AUTOREGRESSIF*/
+93
+94         proc autoreg data=DATAP;
+95         model  Inflation= Emission	Inflation1 Reserve_Legale Balance_Commerciale	Taux_Change /
+96         nlag=2 method=ml;
+97         run;
+NOTE: PROCEDURE AUTOREG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.02 seconds
+      
+

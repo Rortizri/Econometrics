@@ -1,0 +1,87 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock monthly panel standing in for data.xlsx (Bolivia and Argentina, 30 months each) */
+5          data DATAP;
+6            length Pays $ 9;
+7            input Pays $ Date Inflation Inflation1 Emission Reserve_Legale Balance_Commerciale Taux_Change;
+8            datalines;
+69         ;
+70         run;
+
+NOTE: The data set WORK.DATAP has 60 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         data DATAB; set DATAP; if Pays='Bolivia'; run;
+
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAB has 30 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+73         data DATAA; set DATAP; if Pays='Argentina'; run;
+
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAA has 30 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+74
+75         /*STATISTIQUES DESCRIPTIVES BOLIVIA*/
+76         proc means data=DATAB;
+77         VAR Emission	Reserve_Legale	Inflation	Balance_Commerciale	Taux_Change;
+78         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+79
+80         /*CORRELATIONS BOLIVIA*/
+81
+82         proc corr data=DATAB;
+83         VAR Emission	Reserve_Legale	Inflation	Balance_Commerciale	Taux_Change;
+84         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85         /*STATISTIQUES DESCRIPTIVES ARGENTINA*/
+86         proc means data=DATAA;
+87         VAR Emission	Reserve_Legale	Inflation	Balance_Commerciale	Taux_Change;
+88         run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+89
+90         /*CORRELATIONS ARGENTINA*/
+91
+92         proc corr data=DATAA;
+93         VAR Emission	Reserve_Legale	Inflation	Balance_Commerciale	Taux_Change;
+94         run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+95         /*ESTIMATEUR MCO BOLIVIA*/
+96         proc reg data=DATAB;
+97         model Inflation= Emission	Reserve_Legale Balance_Commerciale	Taux_Change;
+98         run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

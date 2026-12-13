@@ -1,0 +1,133 @@
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     1
+
+                                                  The MEANS Procedure
+
+               Variable                N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+               Emission               30     136.8620000      38.5656625      58.8000000     211.3100000
+               Reserve_Legale         30      14.6373333       3.1484566      10.4700000      19.4800000
+               Inflation              30       2.6739333       0.4193930       1.1830000       3.2940000
+               Balance_Commerciale    30       6.7823333      29.0594739     -37.7400000      55.7700000
+               Taux_Change            30       7.7672667       0.7145589       6.1450000       9.3860000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     2
+
+                                                   The CORR Procedure
+
+                    5  Variables:  Emission Reserve_Legale Inflation Balance_Commerciale Taux_Change
+
+
+                                                   Simple Statistics
+
+               Variable                    N        Mean     Std Dev         Sum     Minimum     Maximum
+
+               Emission                   30   136.86200    38.56566        4106    58.80000   211.31000
+               Reserve_Legale             30    14.63733     3.14846   439.12000    10.47000    19.48000
+               Inflation                  30     2.67393     0.41939    80.21800     1.18300     3.29400
+               Balance_Commerciale        30     6.78233    29.05947   203.47000   -37.74000    55.77000
+               Taux_Change                30     7.76727     0.71456   233.01800     6.14500     9.38600
+
+
+                                        Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                    Emission  Reserve_Legale     Inflation  Balance_Commerciale   Taux_Change
+
+           Emission                  1.00000         0.05036       0.65873              0.22282       0.43202
+                                                      0.7915        <.0001               0.2366        0.0171
+
+           Reserve_Legale            0.05036         1.00000       0.04033              0.17897      -0.00371
+                                      0.7915                        0.8324               0.3440        0.9845
+
+           Inflation                 0.65873         0.04033       1.00000             -0.12376       0.61106
+                                      <.0001          0.8324                             0.5147        0.0003
+
+           Balance_Commerciale       0.22282         0.17897      -0.12376              1.00000       0.00254
+                                      0.2366          0.3440        0.5147                             0.9894
+
+           Taux_Change               0.43202        -0.00371       0.61106              0.00254       1.00000
+                                      0.0171          0.9845        0.0003               0.9894
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     3
+
+                                                  The MEANS Procedure
+
+               Variable                N            Mean         Std Dev         Minimum         Maximum
+               -----------------------------------------------------------------------------------------
+               Emission               30     140.5716667      40.1705142      70.7900000     225.2200000
+               Reserve_Legale         30      15.1956667       2.8426380      10.1400000      19.8800000
+               Inflation              30       2.5977333       0.3729924       1.8240000       3.3670000
+               Balance_Commerciale    30       8.0903333      28.1522134     -37.6900000      58.0300000
+               Taux_Change            30       8.0122333       0.7631881       6.3080000       9.2440000
+               -----------------------------------------------------------------------------------------
+
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     4
+
+                                                   The CORR Procedure
+
+                    5  Variables:  Emission Reserve_Legale Inflation Balance_Commerciale Taux_Change
+
+
+                                                   Simple Statistics
+
+               Variable                    N        Mean     Std Dev         Sum     Minimum     Maximum
+
+               Emission                   30   140.57167    40.17051        4217    70.79000   225.22000
+               Reserve_Legale             30    15.19567     2.84264   455.87000    10.14000    19.88000
+               Inflation                  30     2.59773     0.37299    77.93200     1.82400     3.36700
+               Balance_Commerciale        30     8.09033    28.15221   242.71000   -37.69000    58.03000
+               Taux_Change                30     8.01223     0.76319   240.36700     6.30800     9.24400
+
+
+                                        Pearson Correlation Coefficients, N = 30
+                                              Prob > |r| under H0: Rho=0
+
+                                    Emission  Reserve_Legale     Inflation  Balance_Commerciale   Taux_Change
+
+           Emission                  1.00000         0.03238       0.68264             -0.05206       0.48310
+                                                      0.8651        <.0001               0.7847        0.0068
+
+           Reserve_Legale            0.03238         1.00000       0.18635              0.20461      -0.09155
+                                      0.8651                        0.3241               0.2781        0.6304
+
+           Inflation                 0.68264         0.18635       1.00000             -0.08802       0.48232
+                                      <.0001          0.3241                             0.6437        0.0069
+
+           Balance_Commerciale      -0.05206         0.20461      -0.08802              1.00000       0.13950
+                                      0.7847          0.2781        0.6437                             0.4622
+
+           Taux_Change               0.48310        -0.09155       0.48232              0.13950       1.00000
+                                      0.0068          0.6304        0.0069               0.4622
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     5
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: Inflation                                              
+
+                                         Number of Observations Read        30
+                                         Number of Observations Used        30
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   4   3.19423   0.79856     10.47    <.0001
+                           Error                  25   1.90660   0.07626                    
+                           Corrected Total        29   5.10082                              
+
+                               Root MSE             0.27616    R-Square            0.6262
+                               Dependent Mean       2.67393    Adj R-Sq            0.5664
+                               Coeff Var           10.32782
+
+                                                  Parameter Estimates                          
+
+                                                        Parameter  Standard                    
+                         Variable                   DF   Estimate     Error   t Value  Pr > |t|
+                         -------------------  --------  ---------  --------  --------  --------
+                         Intercept                   1    0.05773   0.61448      0.09    0.9259
+                         Emission                    1    0.00600   0.00152      3.95    0.0006
+                         Reserve_Legale              1    0.00802   0.01656      0.48    0.6325
+                         Balance_Commerciale         1   -0.00373   0.00185     -2.02    0.0543
+                         Taux_Change                 1    0.21922   0.08004      2.74    0.0112
+

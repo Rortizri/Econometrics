@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_descriptives_ols",
+  "source_file": "Inflation.sas",
+  "source_blob_sha": "205124ceeb5599961a3787819135b9571aa0c273",
+  "source_commit": "1a7bc524cd0a83027102d521b95718932ac9b8de",
+  "notes": "PROC MEANS, CORR and REG for Bolivia and Argentina (lines 11-41); inline mock monthly panel (Bolivia, Argentina, 30 months each) replaces data.xlsx; analysis statements unchanged"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_panel_pooled_between",
+  "source_file": "Inflation.sas",
+  "source_blob_sha": "205124ceeb5599961a3787819135b9571aa0c273",
+  "source_commit": "1a7bc524cd0a83027102d521b95718932ac9b8de",
+  "notes": "Sorted panel, then PROC PANEL pooled and between estimators (lines 46-65); inline mock monthly panel (Bolivia, Argentina, 30 months each) replaces data.xlsx; analysis statements unchanged"
+}
