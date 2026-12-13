@@ -1,0 +1,54 @@
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     1
+
+
+                                                  The PANEL Procedure
+                    Pooled (OLS) Estimates
+                    Dependent Variable: Inflation
+
+                              Model Description
+          Estimation Method                    Pooled
+          Number of Cross Sections             2
+          Time Series Length                   30
+
+                               Fit Statistics
+          SSE                    1.5414    DFE                    54
+          MSE                    0.0285    Root MSE           0.1690
+          R-Square               0.8329
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1      0.396143          0.267356     1.4817      0.1442
+          Emission        1      0.003316          0.000672     4.9343      <.0001
+          Inflation1      1      0.459609          0.047140     9.7498      <.0001
+          Reserve_Legale   1      0.004763          0.007604     0.6264      0.5337
+          Balance_Commerciale   1     -0.003157          0.000794    -3.9744      0.0002
+          Taux_Change     1      0.070848          0.034519     2.0524      0.0450
+
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     2
+
+
+                                                  The PANEL Procedure
+                    Between Groups Estimates
+                    Dependent Variable: Inflation
+
+                              Model Description
+          Estimation Method                    BtwGrps
+          Number of Cross Sections             2
+          Time Series Length                   30
+
+                               Fit Statistics
+          SSE                    0.0000    DFE                     0
+          MSE                         .    Root MSE           0.0000
+          R-Square               1.0000
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1      5.485206                 .          .           .
+          Emission        1     -0.020541                 .          .           .
+          Inflation1      0      0.000000                 .          .           .
+          Reserve_Legale   0      0.000000                 .          .           .
+          Balance_Commerciale   0      0.000000                 .          .           .
+          Taux_Change     0      0.000000                 .          .           .
+

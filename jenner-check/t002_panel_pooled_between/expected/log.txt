@@ -1,0 +1,73 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* mock monthly panel standing in for data.xlsx (Bolivia and Argentina, 30 months each) */
+5          data DATAP;
+6            length Pays $ 9;
+7            input Pays $ Date Inflation Inflation1 Emission Reserve_Legale Balance_Commerciale Taux_Change;
+8            datalines;
+69         ;
+70         run;
+
+NOTE: The data set WORK.DATAP has 60 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         data DATAB; set DATAP; if Pays='Bolivia'; run;
+
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAB has 30 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+73         data DATAA; set DATAP; if Pays='Argentina'; run;
+
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAA has 30 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+74
+75         proc sort data=DATAP;
+76         by Pays Date;
+77         run;
+NOTE: There were 60 observations read from the data set WORK.DATAP.
+NOTE: The data set WORK.DATAP has 60 observations and 8 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+78
+79         /*ESTIMATEUR POOLED=MCO*/
+80
+81         proc panel data=DATAP;
+82         id Pays Date;
+83         model Inflation= Emission Inflation1	Reserve_Legale Balance_Commerciale	Taux_Change/POOLED;
+84         run;
+NOTE: PROCEDURE PANEL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+85
+86         /*ESTIMATEUR BETWEEN*/
+87
+88         proc panel data=DATAP;
+89         id Pays Date;
+90         model
+91         Inflation= Emission	Inflation1 Reserve_Legale Balance_Commerciale	Taux_Change/BTWNG;
+92         run;
+NOTE: PROCEDURE PANEL used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

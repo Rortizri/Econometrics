@@ -1,0 +1,191 @@
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: Inflation                                              
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   7.68106   1.53621     53.82    <.0001
+                           Error                  54   1.54144   0.02855                    
+                           Corrected Total        59   9.22250                              
+
+                               Root MSE             0.16895    R-Square            0.8329
+                               Dependent Mean       2.63583    Adj R-Sq            0.8174
+                               Coeff Var            6.40985
+
+                                                  Parameter Estimates                           
+
+                                                       Parameter    Standard                    
+                        Variable                   DF   Estimate       Error   t Value  Pr > |t|
+                        -------------------  --------  ---------  ----------  --------  --------
+                        Intercept                   1    0.39614     0.26736      1.48    0.1442
+                        Emission                    1    0.00332  0.00067201      4.93    <.0001
+                        Inflation1                  1    0.45961     0.04714      9.75    <.0001
+                        Reserve_Legale              1    0.00476     0.00760      0.63    0.5337
+                        Balance_Commerciale         1   -0.00316  0.00079441     -3.97    0.0002
+                        Taux_Change                 1    0.07085     0.03452      2.05    0.0450
+
+                                     Test of First and Second Moment Specification
+
+                                           DF  Chi-Square  Pr > ChiSq
+                                     --------  ----------  ----------
+                                           20       25.24      0.1924
+
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     2
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                             Dependent Variable: Inflation                                              
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   7.68106   1.53621     53.82    <.0001
+                           Error                  54   1.54144   0.02855                    
+                           Corrected Total        59   9.22250                              
+
+                               Root MSE             0.16895    R-Square            0.8329
+                               Dependent Mean       2.63583    Adj R-Sq            0.8174
+                               Coeff Var            6.40985
+
+                                                  Parameter Estimates                           
+
+                                                       Parameter    Standard                    
+                        Variable                   DF   Estimate       Error   t Value  Pr > |t|
+                        -------------------  --------  ---------  ----------  --------  --------
+                        Intercept                   1    0.39614     0.26736      1.48    0.1442
+                        Emission                    1    0.00332  0.00067201      4.93    <.0001
+                        Inflation1                  1    0.45961     0.04714      9.75    <.0001
+                        Reserve_Legale              1    0.00476     0.00760      0.63    0.5337
+                        Balance_Commerciale         1   -0.00316  0.00079441     -3.97    0.0002
+                        Taux_Change                 1    0.07085     0.03452      2.05    0.0450
+
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     3
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   Inflation
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 1.54143581    DFE                                       54
+          MSE                    0.02855    Root MSE                             0.16895
+          SBC                 -24.859123    AIC                                -37.42519
+          MAE                  0.1302305    AICC                              -35.840285
+          MAPE                 5.0863997    HQC                                -32.50991
+          Durbin-Watson           2.0078    Total R-Square                        0.8329
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       0.3961       0.2674     1.48     0.1442
+          Emission         1     0.003316     0.000672     4.93     <.0001
+          Inflation1       1       0.4596       0.0471     9.75     <.0001
+          Reserve_Legale   1     0.004763     0.007604     0.63     0.5337
+          Balance_Commerciale   1    -0.003157     0.000794    -3.97     0.0002
+          Taux_Change      1       0.0708       0.0345     2.05     0.0450
+
+                     Tests for Normality
+
+          Jarque-Bera        0.6609  Pr > ChiSq    0.7186
+          Shapiro-Wilk       0.9864  Pr < W        0.7446
+          Skewness          -0.2043
+          Kurtosis           2.6879
+
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     4
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   Inflation
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 1.54143581    DFE                                       54
+          MSE                    0.02855    Root MSE                             0.16895
+          SBC                 -24.859123    AIC                                -37.42519
+          MAE                  0.1302305    AICC                              -35.840285
+          MAPE                 5.0863997    HQC                                -32.50991
+          Durbin-Watson           2.0078    Total R-Square                        0.8329
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       0.3961       0.2674     1.48     0.1442
+          Emission         1     0.003316     0.000672     4.93     <.0001
+          Inflation1       1       0.4596       0.0471     9.75     <.0001
+          Reserve_Legale   1     0.004763     0.007604     0.63     0.5337
+          Balance_Commerciale   1    -0.003157     0.000794    -3.97     0.0002
+          Taux_Change      1       0.0708       0.0345     2.05     0.0450
+
+                     Estimates of Autocorrelations
+
+          Lag    Covariance    Correlation    -1 9 8 7 6 5 4 3 2 1 0 1 2 3 4 5 6 7 8 9 1
+            0     0.0256906       1.000000    |                    |********************|
+            1    -0.0002689      -0.010467    |                    |                    |
+            2    -0.0027055      -0.105310    |                  **|                    |
+
+                    Preliminary MSE    0.0254
+
+              Estimates of Autoregressive Parameters
+
+                          Standard
+          Lag   Coefficient      Error    t Value
+          ------------------------------------------
+            1      0.011571   0.137902       0.08
+            2      0.105431   0.137902       0.76
+
+                    Algorithm converged.
+
+                    Maximum Likelihood Estimates
+
+          SSE                  1.5170858    DFE                                       52
+          MSE                    0.02917    Root MSE                             0.17081
+          SBC                 -17.585133    AIC                               -34.339889
+          MAE                 0.12889987    AICC                               -31.51636
+          MAPE                5.05175945    HQC                               -27.786183
+          Log Likelihood      25.1699446    Transformed Regression R-Square       0.8580
+          Durbin-Watson           1.9590    Total R-Square                        0.8355
+                                            Observations                              60
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       0.4739       0.2652     1.79     0.0798
+          Emission         1     0.003196     0.000705     4.54     <.0001
+          Inflation1       1       0.4752       0.0521     9.13     <.0001
+          Reserve_Legale   1     0.001750     0.007531     0.23     0.8171
+          Balance_Commerciale   1    -0.003237     0.000806    -4.01     0.0002
+          Taux_Change      1       0.0638       0.0361     1.77     0.0831
+          AR1              1       0.0406       0.1516     0.27     0.7899
+          AR2              1       0.1397       0.1544     0.90     0.3697
+
+                        Autoregressive parameters assumed given
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1       0.4739       0.2561     1.85     0.0699
+          Emission         1     0.003196     0.000686     4.66     <.0001
+          Inflation1       1       0.4752       0.0465    10.21     <.0001
+          Reserve_Legale   1     0.001750     0.007356     0.24     0.8128
+          Balance_Commerciale   1    -0.003237     0.000798    -4.06     0.0002
+          Taux_Change      1       0.0638       0.0335     1.90     0.0624
+

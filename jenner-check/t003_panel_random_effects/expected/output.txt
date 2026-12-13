@@ -1,0 +1,36 @@
+                                                   The Jenner System               09:50 Sunday, December 13, 2026     1
+
+
+                                                  The PANEL Procedure
+                    Fuller and Battese Variance Components (RanOne)
+                    Dependent Variable: Inflation
+
+                              Model Description
+          Estimation Method                    RanOne
+          Number of Cross Sections             2
+          Time Series Length                   30
+
+                               Fit Statistics
+          SSE                    1.4984    DFE                    54
+          MSE                    0.0277    Root MSE           0.1666
+          R-Square               0.8366
+
+                         Variance Component Estimates
+          Variance Component for Cross Sections        0.001539
+          Variance Component for Error                 0.027749
+
+                       Hausman Test for Random Effects
+          Coefficients     DF     m Value     Pr > m
+          ------------------------------------------
+          5                1           1.00     0.3173
+
+                         Parameter Estimates
+          Variable       DF      Estimate    Standard Error    t Value    Pr > |t|
+          ------------------------------------------------------------------------
+          Intercept       1      0.345267          0.268187     1.2874      0.2034
+          Emission        1      0.003329          0.000663     5.0232      <.0001
+          Inflation1      1      0.451579          0.046924     9.6237      <.0001
+          Reserve_Legale   1      0.005707          0.007536     0.7573      0.4522
+          Balance_Commerciale   1     -0.003156          0.000783    -4.0295      0.0002
+          Taux_Change     1      0.077886          0.034500     2.2576      0.0280
+
